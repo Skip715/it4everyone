@@ -59,8 +59,8 @@ export default function ContactSection() {
             Tell us about your technology roadmap and we&apos;ll prepare a fully customised procurement proposal — from a single device to a full enterprise rollout.
           </p>
           {[
-            { label: 'Address', value: 'Regus The Gatehouse, Gatehouse Way, Aylesbury, Buckinghamshire', icon: '📍' },
-            { label: 'Phone', value: '01296 816012 · 07518 577981', icon: '📞' },
+            { label: 'Registered address', value: 'Flat 1 Chestnut Court, 127 Richmond Road, Kingston Upon Thames, Surrey, England KT2 5BX', icon: '📍' },
+            { label: 'Phone', value: '+34 674 366 113', icon: '📞' },
             { label: 'Email', value: 'sraper@it4eo.co.uk', icon: '✉️' },
             { label: 'Website', value: 'www.it4eo.co.uk', icon: '🌐' },
           ].map(({ label, value, icon }) => (

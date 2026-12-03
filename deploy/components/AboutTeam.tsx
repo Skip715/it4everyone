@@ -23,7 +23,7 @@ export default function AboutTeam() {
             <p className="text-[12px] font-bold mb-3" style={{ color: '#1976D2' }}>Founder & Sales Director</p>
             <p className="text-[13px] leading-[1.65] mb-3" style={{ color: '#546E7A' }}>Founded IT4Everyone in 2020 with a mission to make enterprise-grade IT procurement accessible to UK businesses of all sizes.</p>
             <div className="flex flex-wrap gap-1.5">
-              <a href="tel:01296816012" className="text-[11px] px-3 py-1 rounded-xl" style={{ background: '#EAF2FB', color: '#0D47A1' }}>01296 816012</a>
+              <a href="tel:+34674366113" className="text-[11px] px-3 py-1 rounded-xl" style={{ background: '#EAF2FB', color: '#0D47A1' }}>+34 674 366 113</a>
               <a href="mailto:sraper@it4eo.co.uk" className="text-[11px] px-3 py-1 rounded-xl" style={{ background: '#EAF2FB', color: '#0D47A1' }}>sraper@it4eo.co.uk</a>
             </div>
           </div>

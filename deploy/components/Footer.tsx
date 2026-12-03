@@ -13,8 +13,7 @@ export default function Footer() {
             UK independent B2B IT stockist. Dell, HP, Lenovo and more — delivered nationwide with dedicated account management.
           </p>
           <div className="mt-4 flex flex-col gap-1.5">
-            <a href="tel:01296816012" className="text-[12px] hover:text-sky-400 transition-colors" style={{ color: '#546E7A' }}>📞 01296 816012</a>
-            <a href="tel:07518577981" className="text-[12px] hover:text-sky-400 transition-colors" style={{ color: '#546E7A' }}>📱 07518 577981</a>
+            <a href="tel:+34674366113" className="text-[12px] hover:text-sky-400 transition-colors" style={{ color: '#546E7A' }}>📞 +34 674 366 113</a>
             <a href="mailto:sraper@it4eo.co.uk" className="text-[12px] hover:text-sky-400 transition-colors" style={{ color: '#546E7A' }}>✉️ sraper@it4eo.co.uk</a>
           </div>
         </div>
@@ -37,7 +36,7 @@ export default function Footer() {
           ))}
           <div className="mt-4 pt-4" style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
             <p className="text-[12px] leading-[1.6]" style={{ color: '#37474F' }}>
-              Regus The Gatehouse<br />Gatehouse Way<br />Aylesbury, Buckinghamshire
+              Flat 1 Chestnut Court<br />127 Richmond Road<br />Kingston Upon Thames<br />Surrey, England KT2 5BX
             </p>
           </div>
         </div>
