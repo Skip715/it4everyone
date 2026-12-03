@@ -202,10 +202,9 @@ export const companyInfo = {
   name: 'IT4Everyone Ltd',
   trading: 'IT4EVERYONE LTD',
   tagline: 'Your Dell Specialist',
-  phone1: '01296 816012',
-  phone2: '07518 577981',
-  email: 'info@it4eo.co.uk',
+  phone1: '+34 674 366 113',
+  email: 'sraper@it4eo.co.uk',
   website: 'www.it4eo.co.uk',
-  address: 'Regus The Gatehouse, Gatehouse Way, Aylesbury, Buckinghamshire',
+  address: 'Flat 1 Chestnut Court, 127 Richmond Road, Kingston Upon Thames, Surrey, England KT2 5BX',
   founded: '2020',
 }
