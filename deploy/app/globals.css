@@ -5,7 +5,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Inter Variable', 'Inter', 'Segoe UI', system-ui, sans-serif;
   color: #0D2B5E;
   background: #fff;
 }

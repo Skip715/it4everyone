@@ -1,22 +1,33 @@
+import Opener from '@/components/Opener'
 import Hero from '@/components/Hero'
-import { TrustBar, BrandsBar } from '@/components/TrustBar'
+import { TrustBar } from '@/components/TrustBar'
+import AboutCollage from '@/components/AboutCollage'
 import ProductGrid from '@/components/ProductGrid'
 import ServicesSection from '@/components/ServicesSection'
+import StatsBand from '@/components/StatsBand'
+import WhyUsSection from '@/components/WhyUsSection'
 import B2BSection from '@/components/B2BSection'
 import ContactSection from '@/components/ContactSection'
-import WhyUsSection from '@/components/WhyUsSection'
+import HomeMotion from '@/components/HomeMotion'
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <TrustBar />
-      <BrandsBar />
+      <div className="rd">
+        <Opener />
+        <Hero />
+        <TrustBar />
+        <AboutCollage />
+      </div>
       <ProductGrid />
-      <ServicesSection />
-      <WhyUsSection />
-      <B2BSection />
+      <div className="rd">
+        <ServicesSection />
+        <StatsBand />
+        <WhyUsSection />
+        <B2BSection />
+      </div>
       <ContactSection />
+      <HomeMotion />
     </>
   )
 }

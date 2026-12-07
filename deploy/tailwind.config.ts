@@ -21,7 +21,7 @@ const config: Config = {
         'pale-2': '#F0F6FF',
       },
       fontFamily: {
-        sans: ['Inter', 'Segoe UI', 'system-ui', 'sans-serif'],
+        sans: ['Inter Variable', 'Inter', 'Segoe UI', 'system-ui', 'sans-serif'],
       },
       keyframes: {
         float: {

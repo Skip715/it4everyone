@@ -1,39 +1,26 @@
-export function TrustBar() {
-  const items = [
-    { icon: '🚚', label: 'Fast UK-wide delivery' },
-    { icon: '🛡️', label: '100% genuine hardware' },
-    { icon: '👤', label: 'Dedicated account manager' },
-    { icon: '🔄', label: 'Flexible leasing & subscriptions' },
-    { icon: '♻️', label: 'Certified data wiping' },
-  ]
+import Icon from './site/Icons'
 
+const items = [
+  { icon: 'truck', label: 'Fast UK-wide delivery' },
+  { icon: 'shield', label: '100% genuine hardware' },
+  { icon: 'user', label: 'Dedicated account manager' },
+  { icon: 'cycle', label: 'Flexible leasing & subscriptions' },
+  { icon: 'wipe', label: 'Certified data wiping' },
+]
+
+export function TrustBar() {
   return (
-    <div className="bg-navy-dark border-t border-white/[0.06] px-10 py-4 flex justify-around flex-wrap gap-2">
-      {items.map(({ icon, label }) => (
-        <div key={label} className="flex items-center gap-2.5">
-          <div className="w-8 h-8 bg-white/[0.07] rounded-lg flex items-center justify-center flex-shrink-0 text-sm">
-            {icon}
-          </div>
-          <span className="text-[12.5px] text-sky-muted font-medium">{label}</span>
-        </div>
-      ))}
-    </div>
+    <section className="trust" data-hd="dark">
+      <ul id="trust">{items.map(i => <li key={i.label}><Icon name={i.icon} size={30} />{i.label}</li>)}</ul>
+    </section>
   )
 }
 
-export function BrandsBar() {
-  const brands = ['DELL', 'HP', 'LENOVO', 'MICROSOFT', 'CISCO', 'SAMSUNG', 'APPLE']
+export const brands = ['DELL', 'HP', 'LENOVO', 'MICROSOFT', 'CISCO', 'SAMSUNG', 'APPLE']
 
+/** Kept for older page files that still import it — the homepage now shows brands inside the About section. */
+export function BrandsBar() {
   return (
-    <div className="bg-gray-50 border-b border-gray-200 px-10 py-4 flex items-center gap-3 flex-wrap">
-      <span className="text-[10.5px] font-bold text-gray-400 uppercase tracking-[1.2px] mr-1">
-        Brands we supply ·
-      </span>
-      {brands.map(b => (
-        <div key={b} className="bg-white border border-gray-200 text-slate-600 text-xs font-bold px-4 py-1.5 rounded tracking-[0.8px]">
-          {b}
-        </div>
-      ))}
-    </div>
+    <div className="rd"><div className="band about" style={{ paddingBlock: 28 }}><div className="wrap brands" style={{ marginTop: 0, borderTop: 0 }}><small>Brands we supply</small><div>{brands.map(b => <span key={b}>{b}</span>)}</div></div></div></div>
   )
 }
