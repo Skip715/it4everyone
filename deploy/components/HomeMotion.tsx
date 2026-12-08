@@ -78,6 +78,13 @@ export default function HomeMotion() {
       gsap.from('#col .tag', { scale: 0, duration: 0.9, ease: 'back.out(2)', delay: 0.6, scrollTrigger: { trigger: '#col', start: 'top 80%' } })
       /* 3 product cards rise in a wave */
       gsap.from('#grid > *', { y: 90, scale: 0.94, opacity: 0, stagger: 0.07, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '#grid', start: 'top 85%' } })
+      /* software: layered panels slide in from different sides, chart bars grow, phone floats */
+      gsap.from('#crmVis .bgt', { x: 120, rotation: 6, opacity: 0, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '#crmVis', start: 'top 80%' } })
+      gsap.from('#crmVis .dash', { x: -120, y: 40, opacity: 0, duration: 1.4, ease: 'expo.out', delay: 0.1, scrollTrigger: { trigger: '#crmVis', start: 'top 80%' } })
+      gsap.from('#crmVis .chart span', { scaleY: 0, stagger: 0.05, duration: 0.9, ease: 'expo.out', delay: 0.5, scrollTrigger: { trigger: '#crmVis', start: 'top 80%' } })
+      gsap.from('#crmVis .phone', { y: 160, rotation: 6, opacity: 0, duration: 1.5, ease: 'expo.out', delay: 0.25, scrollTrigger: { trigger: '#crmVis', start: 'top 80%' } })
+      gsap.from(['#crmVis .mark-card', '#crmVis .chip-card'], { scale: 0, stagger: 0.15, duration: 0.9, ease: 'back.out(2)', delay: 0.7, scrollTrigger: { trigger: '#crmVis', start: 'top 80%' } })
+      gsap.to('#crmVis .phone', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '#crmVis', start: 'top bottom', end: 'bottom top', scrub: true } })
       /* 4 services stack: the card underneath eases back as the next lands */
       const mm = gsap.matchMedia()
       mm.add('(min-width:861px)', () => {

@@ -6,7 +6,7 @@ import { BtnChip } from './site/Btn'
 
 const details = [
   { icon: 'pin', label: 'Registered address', value: 'Flat 1 Chestnut Court, 127 Richmond Road, Kingston Upon Thames, Surrey, England KT2 5BX' },
-  { icon: 'phone', label: 'Phone', value: '+34 674 366 113', href: 'tel:+34674366113' },
+  { icon: 'phone', label: 'Phone', value: '020 8040 4448', href: 'tel:+442080404448' },
   { icon: 'mail', label: 'Email', value: 'sraper@it4eo.co.uk', href: 'mailto:sraper@it4eo.co.uk' },
   { icon: 'globe', label: 'Website', value: 'www.it4eo.co.uk' },
 ]

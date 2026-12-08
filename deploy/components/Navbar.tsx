@@ -9,6 +9,7 @@ import Btn, { SHOP_URL } from './site/Btn'
 const links = [
   { href: '/', label: 'Home' },
   { href: '/products', label: 'Products' },
+  { href: '/#software', label: 'Software' },
   { href: '/services', label: 'Services' },
   { href: '/#b2b', label: 'B2B' },
   { href: '/leasing', label: 'Leasing' },
@@ -72,7 +73,7 @@ export default function Navbar() {
       <header className={cls} id="hd">
         <a className="logo" href="/" onClick={onLogo} aria-label="IT4Everyone home"><Logo width={210} /></a>
         <nav aria-label="Quick links">
-          <a className="ph" href="tel:+34674366113">+34 674 366 113</a>
+          <a className="ph" href="tel:+442080404448">020 8040 4448</a>
           <Btn href={SHOP_URL} external variant="ow" className="shop">Shop now</Btn>
           <Btn href="/contact" variant="bl" className="quote">Get a quote</Btn>
           <button className="mb" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(true)}><i><b /><b /></i>Menu</button>
@@ -90,7 +91,7 @@ export default function Navbar() {
           ))}
         </nav>
         <aside>
-          <div><strong>Phone</strong><a href="tel:+34674366113">+34 674 366 113</a></div>
+          <div><strong>Phone</strong><a href="tel:+442080404448">020 8040 4448</a></div>
           <div><strong>Email</strong><a href="mailto:sraper@it4eo.co.uk">sraper@it4eo.co.uk</a></div>
           <div><strong>Location</strong>Kingston Upon Thames, Surrey</div>
           <Btn href={SHOP_URL} external variant="bk" className="self-start">Shop now</Btn>

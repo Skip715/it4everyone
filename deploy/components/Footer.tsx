@@ -10,11 +10,11 @@ export default function Footer() {
           <div>
             <Logo width={230} />
             <p>UK independent B2B IT stockist. Dell, HP, Lenovo and more — delivered nationwide with dedicated account management.</p>
-            <div className="c"><a href="tel:+34674366113">+34 674 366 113</a><a href="mailto:sraper@it4eo.co.uk">sraper@it4eo.co.uk</a></div>
+            <div className="c"><a href="tel:+442080404448">020 8040 4448</a><a href="mailto:sraper@it4eo.co.uk">sraper@it4eo.co.uk</a></div>
           </div>
           <div>
             <h4>Products</h4>
-            <ul>{['Laptops', 'Desktops', 'Servers', 'Monitors & Peripherals', 'Networking', 'Data Storage', 'Recertified Assets'].map(l => <li key={l}><Link href="/products">{l}</Link></li>)}</ul>
+            <ul>{['Laptops', 'Desktops', 'Servers', 'Monitors & Peripherals', 'Networking', 'Data Storage', 'Recertified Assets'].map(l => <li key={l}><Link href="/products">{l}</Link></li>)}<li><Link href="/#software">CRM software</Link></li></ul>
           </div>
           <div>
             <h4>Services</h4>

@@ -3,6 +3,7 @@ import Hero from '@/components/Hero'
 import { TrustBar } from '@/components/TrustBar'
 import AboutCollage from '@/components/AboutCollage'
 import ProductGrid from '@/components/ProductGrid'
+import CrmSection from '@/components/CrmSection'
 import ServicesSection from '@/components/ServicesSection'
 import StatsBand from '@/components/StatsBand'
 import WhyUsSection from '@/components/WhyUsSection'
@@ -21,6 +22,7 @@ export default function Home() {
       </div>
       <ProductGrid />
       <div className="rd">
+        <CrmSection />
         <ServicesSection />
         <StatsBand />
         <WhyUsSection />

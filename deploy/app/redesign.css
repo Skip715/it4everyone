@@ -75,7 +75,7 @@ html.lenis,html.lenis body{height:auto}
 .rd .menu{position:fixed;inset:0;z-index:80;background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:5vw;padding:120px max(5vw,20px) 48px;clip-path:inset(0 0 100% 0);transition:clip-path .75s cubic-bezier(.8,0,.2,1);visibility:hidden}
 .rd .menu.open{clip-path:inset(0);visibility:visible}
 .rd .menu nav{display:grid;align-content:center}
-.rd .menu nav a{font:500 clamp(40px,6.2vw,92px)/1.08 var(--font-head);letter-spacing:-.04em;overflow:hidden;display:block}
+.rd .menu nav a{font:500 clamp(30px,min(6vw,7.4vh),88px)/1.08 var(--font-head);letter-spacing:-.04em;overflow:hidden;display:block}
 .rd .menu nav a span{display:inline-block;transform:translateY(105%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .rd .menu.open nav a span{transform:none}
 .rd .menu nav a:hover span{color:var(--black)}
@@ -294,3 +294,55 @@ html.lenis,html.lenis body{height:auto}
 .rd .det a{color:inherit}
 .rd .btn:disabled{opacity:.6;cursor:wait}
 .rd input::placeholder,.rd textarea::placeholder{color:#ffffff55}
+/* ---- CRM software (IT4Everyone service) ---- */
+.rd .crm{background:#fff}
+.rd .crm .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:6vw;align-items:center}
+.rd .crm .lead{font-size:18px;color:#3d5577;max-width:48ch;margin:26px 0 28px}
+.rd .crm .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin-bottom:28px;max-width:560px}
+.rd .crm .feat h3{font-size:18px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.rd .crm .feat h3::before{content:"";width:9px;height:9px;border-radius:2.5px;background:var(--blue);flex:none}
+.rd .crm .feat p{margin:0;font-size:14px;color:var(--grey);line-height:1.5}
+.rd .crm .plat{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:32px}
+.rd .crm .plat small{font-size:12px;font-weight:700;color:var(--grey);margin-right:6px}
+.rd .crm .plat small.any{font-weight:500;margin-left:6px}
+.rd .crm .plat span{padding:7px 14px;border-radius:999px;background:var(--ice);font-size:13px;font-weight:600}
+.rd .crm .cta{display:flex;flex-wrap:wrap;gap:12px}
+.rd .crm-vis{position:relative;aspect-ratio:1/.92}
+.rd .crm-vis .bgt{position:absolute;inset:6% 4% 10% 12%;border-radius:28px;background:linear-gradient(150deg,#1e88e5,#0d2b5e)}
+.rd .crm-vis .dash{position:absolute;left:0;top:14%;width:76%;background:#fff;border-radius:18px;box-shadow:0 40px 80px -30px #0d2b5e88;padding:16px;display:grid;gap:14px}
+.rd .crm-vis .bar{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--navy)}
+.rd .crm-vis .bar i{width:9px;height:9px;border-radius:50%;background:#dfe6ef}.rd .crm-vis .bar span{margin-left:8px}
+.rd .crm-vis .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rd .crm-vis .kpis div{background:var(--ice);border-radius:12px;padding:10px}
+.rd .crm-vis .kpis small{display:block;font-size:10px;color:var(--grey);font-weight:600}
+.rd .crm-vis .kpis b{display:block;font-family:var(--font-head);font-size:clamp(16px,1.6vw,24px);font-weight:600;letter-spacing:-.03em;color:var(--navy)}
+.rd .crm-vis .kpis em{font-style:normal;font-size:10px;font-weight:700;color:#1b9e5a}
+.rd .crm-vis .chart{height:90px;display:flex;align-items:flex-end;gap:6px;padding:8px 4px 0;border-bottom:1px solid var(--line)}
+.rd .crm-vis .chart span{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,var(--sky),var(--blue));transform-origin:bottom}
+.rd .crm-vis .rows{display:grid;gap:6px}
+.rd .crm-vis .rows div{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;color:var(--navy);padding:6px 4px;border-bottom:1px solid var(--line)}
+.rd .crm-vis .rows i{width:22px;height:22px;border-radius:7px;background:var(--ice)}
+.rd .crm-vis .rows em{margin-left:auto;font-style:normal;font-size:10px;font-weight:700;padding:3px 8px;border-radius:999px}
+.rd .crm-vis .rows em.b{background:#e3f0fd;color:var(--blue)}.rd .crm-vis .rows em.g{background:#e2f5ea;color:#1b9e5a}.rd .crm-vis .rows em.o{background:#fff1e0;color:#c46a00}
+.rd .crm-vis .phone{position:absolute;right:2%;top:2%;width:34%;aspect-ratio:9/18;background:var(--black);border-radius:26px;padding:26px 10px 12px;display:grid;align-content:start;gap:8px;box-shadow:0 40px 70px -24px #000a;color:#fff}
+.rd .crm-vis .phone .notch{position:absolute;left:50%;top:8px;width:34%;height:8px;border-radius:6px;background:#000;transform:translateX(-50%)}
+.rd .crm-vis .phone small{font-size:11px;font-weight:700;color:#ffffffa0}
+.rd .crm-vis .task{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;background:#ffffff12;border-radius:10px;padding:8px}
+.rd .crm-vis .task i{width:12px;height:12px;border-radius:4px;border:1.5px solid var(--sky);flex:none}
+.rd .crm-vis .task.done i{background:var(--sky)}.rd .crm-vis .task.done{color:#ffffff90;text-decoration:line-through}
+.rd .crm-vis .pring{position:relative;width:62%;justify-self:center;margin-top:8px}
+.rd .crm-vis .pring svg{width:100%;transform:rotate(-90deg)}
+.rd .crm-vis .pring circle{fill:none;stroke:#ffffff1c;stroke-width:4}
+.rd .crm-vis .pring circle.p{stroke:var(--sky);stroke-dasharray:94.2;stroke-dashoffset:26;stroke-linecap:round}
+.rd .crm-vis .pring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-head);font-size:16px}
+.rd .crm-vis .mark-card{position:absolute;left:6%;bottom:2%;width:20%;aspect-ratio:1;border-radius:20px;background:#fff;display:grid;place-items:center;box-shadow:0 24px 50px -20px #0d2b5e77}
+.rd .crm-vis .mark-card svg{width:62%;height:auto}
+.rd .crm-vis .chip-card{position:absolute;right:6%;bottom:6%;background:#fff;color:var(--navy);border-radius:14px;padding:12px 16px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;box-shadow:0 20px 40px -14px #0d2b5e66}
+.rd .crm-vis .chip-card i{width:10px;height:10px;border-radius:2.5px;background:var(--blue);animation:pulse 1.8s infinite}
+@media(max-width:900px){.rd .crm .wrap{grid-template-columns:1fr}.rd .crm-vis{max-width:560px;width:100%;justify-self:center}}
+@media(max-width:520px){.rd .crm .feat{grid-template-columns:1fr}.rd .crm-vis{aspect-ratio:auto;padding:8% 0 18%}.rd .crm-vis .phone,.rd .crm-vis .mark-card{display:none}.rd .crm-vis .dash{position:relative;top:auto;width:92%;margin-left:4%}.rd .crm-vis .chip-card{bottom:4%}}
+/* software card in the catalogue */
+.rd .pc.sw .im{background:linear-gradient(150deg,#1e88e5,#0d2b5e)}
+.rd .pc.sw .im svg{width:38%;height:auto}
+.rd .pc .enq{font-size:14px;font-weight:700;color:var(--grey)}
+.rd .pc a.add{display:flex;align-items:center;text-decoration:none}

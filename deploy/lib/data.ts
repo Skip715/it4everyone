@@ -202,7 +202,7 @@ export const companyInfo = {
   name: 'IT4Everyone Ltd',
   trading: 'IT4EVERYONE LTD',
   tagline: 'Your Dell Specialist',
-  phone1: '+34 674 366 113',
+  phone1: '020 8040 4448',
   email: 'sraper@it4eo.co.uk',
   website: 'www.it4eo.co.uk',
   address: 'Flat 1 Chestnut Court, 127 Richmond Road, Kingston Upon Thames, Surrey, England KT2 5BX',
